@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "SyndicApp",
+    "slug": "syndicapp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0D1B2A"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/icon.png",
+        "backgroundColor": "#0D1B2A"
+      },
+      "package": "com.syndicapp.mobile"
+    },
+    "ios": {
+      "bundleIdentifier": "com.syndicapp.mobile"
+    }
+  }
+}

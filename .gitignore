@@ -1,0 +1,13 @@
+node_modules/
+.expo/
+dist/
+.expo-export-test/
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+*.orig.*
+web-build/
+npm-debug.*
+*.log
